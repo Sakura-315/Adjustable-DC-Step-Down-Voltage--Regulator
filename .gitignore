@@ -1,0 +1,66 @@
+﻿# 浣跨敤璇存槑锛氬皢鏈枃浠跺鍒跺埌鏈槦 Git 浠撳簱鏍圭洰褰曪紝骞堕噸鍛藉悕涓?.gitignore
+
+# ===== 鎿嶄綔绯荤粺涓庣紪杈戝櫒 =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ===== LaTeX 缂栬瘧涓存椂鏂囦欢锛堟敞鎰忥細鍒囧嬁蹇界暐 .tex 鍜屾渶缁?.pdf锛?====
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# ===== Keil MDK / STM32CubeIDE / CMake / PlatformIO =====
+*.o
+*.d
+*.crf
+*.axf
+*.dep
+*.lst
+*.map
+*.lnp
+*.scvd
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+Debug/
+Release/
+build/
+cmake-build-*/
+.pio/
+Objects/
+Listings/
+
+# ===== Python / OpenCV / 鏈哄櫒瀛︿範 =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ===== KiCad / Altium / 绔嬪垱 EDA 涓存椂缂撳瓨 =====
+*-backups/
+*.bak
+*.lck
+*.kicad_prl
+fp-info-cache
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+
