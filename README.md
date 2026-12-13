@@ -23,16 +23,37 @@
 .
 ├── README.md                 # 本说明文件（含复现步骤）
 ├── .gitignore                # 忽略编译缓存与临时文件
-├── hardware/                 # 原理图、PCB 源文件、Gerber、BOM、结构件
-├── software/                 # 单片机 / 控制程序源码（不含编译产物）
-├── test_data/                # 原始测试表格、示波器波形截图、校准记录
+├── hardware/                 # 硬件资料
+│   ├── docs/                 # 芯片数据手册（PL8322、INA226、ESP32-C3/-S3）
+│   ├── schematic/            # 原理图源文件（KiCad / Altium / 立创 EDA）
+│   ├── pcb/                  # PCB 源文件与 Gerber
+│   ├── bom/                  # 物料清单与采购记录
+│   └── mechanical/           # 结构件、外壳、3D 模型
+├── software/                 # 固件源码（ESP32-C3，不含编译产物）
+├── test_data/                # 原始测试表格、示波器截图、校准记录
 └── docs/
-    ├── design_report/        # 设计报告（必须同时包含 .pdf 与 .tex 及配图）
-    └── weekly_reports/       # 按成员分目录保存的个人周报
-        ├── 成员1/
-        ├── 成员2/
-        └── 成员3/
+    ├── design_report/        # 设计报告（.pdf + .tex 源文件及配图）
+    └── weekly_reports/       # 个人周报（按成员分目录）
+        ├── 成员1/            # 刘一霄
+        ├── 成员2/            # 尹豪健
+        └── 成员3/            # 周顾浩
 ```
+
+### 各目录放什么
+
+| 目录 | 放什么 | 负责人 |
+| :--- | :--- | :--- |
+| `hardware/docs/` | 芯片手册、器件规格书 | 全队 |
+| `hardware/schematic/` | 原理图源文件（.kicad_sch / .SchDoc 等） | 刘一霄 |
+| `hardware/pcb/` | PCB 源文件、Gerber、钻孔文件 | 尹豪健 |
+| `hardware/bom/` | 物料清单、采购与到货记录 | 尹豪健 |
+| `hardware/mechanical/` | 外壳、固定件、3D 模型 | 待定 |
+| `software/` | ESP32-C3 固件工程（不含 build 产物） | 周顾浩 |
+| `test_data/` | 实测表格、波形截图、校准记录 | 全队 |
+| `docs/design_report/` | 设计报告 `.tex` 与编译出的 `.pdf` | 全队 |
+| `docs/weekly_reports/` | 每人每周的周报 | 各自 |
+
+> 空目录里都放了 `.gitkeep`，否则 Git 不会保存空文件夹。
 
 ## 环境依赖与复现说明
 
